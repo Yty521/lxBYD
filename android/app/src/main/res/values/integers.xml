@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 默认不声明分屏支持；仅在 values-v32 限定符下置 1，对齐 BYD 启动器准入口径 -->
+    <integer name="byd_support_split_activity">0</integer>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+（API 31+）车机：声明本应用支持进入三七分屏列表（1 = 支持） -->
+    <integer name="byd_support_split_activity">1</integer>
+</resources>
